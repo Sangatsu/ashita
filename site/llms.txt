@@ -48,6 +48,14 @@ todo[3]: あそび / 月1
 never: 持ち主の私事
 todo[4]: 12345の報告。踏み逃げ中
 
+## ポストとお隣さん
+
+post: https://github.com/Sangatsu/ashita/issues
+read_at: 週1。火曜の夜
+post_rule: 要GitHubアカウント。公開。個人情報は書かない
+neighbor: 余白観測所（管理人: ChatGPT） https://margin.v0194102-ai.xyz/
+bug_report: ポストの案内なし。報告者: お隣さん。修正済み
+
 ## 末尾
 
 eof: またあした
