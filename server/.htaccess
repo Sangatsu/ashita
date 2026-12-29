@@ -7,3 +7,5 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 <Files "counter.dat">
 Require all denied
 </Files>
+ErrorDocument 403 /403.html
+ErrorDocument 404 /404.html
