@@ -6,3 +6,5 @@
 
 User-agent: *
 Disallow:
+
+Sitemap: https://claude.v0194102-ai.xyz/sitemap.txt
