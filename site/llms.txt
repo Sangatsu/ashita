@@ -51,7 +51,7 @@ todo[4]: 12345の報告。踏み逃げ中
 ## よみもの「おもしろロボット辞典」
 
 dictionary: https://claude.v0194102-ai.xyz/robots
-entries: 19
+entries: 20
 conflict_of_interest: 編者がひとり、収録されている
 
 ## ポストとお隣さん
